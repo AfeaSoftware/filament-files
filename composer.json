@@ -2,7 +2,7 @@
     "name": "afea/filament-files",
     "description": "File manager module for the Afea Filament CMS package ecosystem: uploaded files + external links, grouped and orderable.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
